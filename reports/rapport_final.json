@@ -1,0 +1,16 @@
+{
+  "date_execution": "2026-05-15T20:46:20.309252",
+  "meilleur_modele": "XGBoost (Optuna)",
+  "meilleur_pr_auc": 0.8358,
+  "resultats": {
+    "XGBoost": 0.8358,
+    "LightGBM": 0.832,
+    "Random_Forest": 0.8104,
+    "MLP": 0.7567,
+    "Logistic_Regression": 0.7115
+  },
+  "non_supervise": {
+    "Isolation_Forest_recall": 0.25,
+    "Autoencoder_recall": 0.8243
+  }
+}

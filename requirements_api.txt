@@ -1,0 +1,142 @@
+# PROJET MACHINE LEARNING AVANCÉ
+## Système Intelligent de Détection de Fraude Bancaire
+
+**Auteur :** TOU Idrissa A Martinien  
+**Date :** 15 Mai 2025  
+**Master / Ingénieur**
+
+---
+
+## 📋 Description du projet
+
+Ce projet implémente un système complet de détection de fraude bancaire 
+utilisant le dataset Credit Card Fraud Detection de Kaggle.
+
+L'objectif est de détecter automatiquement les transactions frauduleuses 
+(0.17% du dataset) en utilisant des techniques avancées de Machine Learning.
+
+---
+
+## 🎯 Fonctionnalités implémentées
+
+| Phase | Description |
+|-------|-------------|
+| Phase 1 | Exploration et prétraitement des données |
+| Phase 2 | Modèles supervisés (LogReg, RF, XGBoost, LightGBM) |
+| Phase 3 | Deep Learning (MLP avec Focal Loss) |
+| Phase 4 | Optimisation automatique (Grid Search, Random Search, Optuna) |
+| Phase 5 | Détection non supervisée (Isolation Forest, Autoencodeur) |
+| Phase 6 | Industrialisation (API, Docker, Streamlit) |
+
+---
+
+## 📊 Résultats principaux
+
+| Modèle | PR-AUC |
+|--------|--------|
+| XGBoost (Optuna) | **0.8358** |
+| LightGBM (Optuna) | **0.8320** |
+| Random Forest | 0.8104 |
+| MLP | 0.7567 |
+
+**Meilleur modèle :** XGBoost avec PR-AUC = 0.8358
+
+---
+
+## 📁 Structure du dossier
+TOU_Idrissa_Projet_Fraude/
+│
+├── TOU_Idrissa_Projet_Fraude.ipynb # Notebook principal
+├── Rapport_Projet.pdf # Rapport scientifique
+├── fraud_api.py # API REST FastAPI
+├── app.py # Interface Streamlit
+├── Dockerfile # Conteneurisation
+├── requirements_api.txt # Dépendances API
+│
+├── models/ # Modèles entraînés
+├── figures/ # Graphiques
+└── reports/ # Rapports JSON
+
+text
+
+---
+
+## 🚀 Installation et utilisation
+
+### 1. Installer les dépendances
+
+```bash
+pip install -r requirements_api.txt
+pip install streamlit plotly
+2. Lancer l'API
+bash
+python fraud_api.py
+Ouvrir : http://localhost:8000/docs
+
+3. Lancer l'interface Streamlit
+bash
+streamlit run app.py
+4. Lancer le notebook
+bash
+jupyter notebook TOU_Idrissa_Projet_Fraude.ipynb
+5. Conteneurisation Docker
+bash
+docker build -t fraud-api .
+docker run -p 8000:8000 fraud-api
+📈 Métriques d'évaluation
+PR-AUC : métrique principale (classe déséquilibrée)
+
+Recall : détection des fraudes
+
+F1-Score : compromis recall/précision
+
+📚 Bibliothèques utilisées
+Python 3.11
+
+Scikit-learn (modèles classiques)
+
+XGBoost, LightGBM (boosting)
+
+TensorFlow/Keras (deep learning)
+
+Optuna (optimisation)
+
+FastAPI, Uvicorn (API)
+
+Streamlit, Plotly (interface)
+
+SHAP (explicabilité)
+
+📧 Contact
+TOU Idrissa A Martinien
+Master / Ingénieur - Machine Learning Avancé
+
+📅 Date de rendu
+15 Mai 2025
+
+text
+
+---
+
+## Créer le fichier README.md :
+
+```python
+# Exécute cette cellule pour créer le README
+readme_content = '''[le contenu ci-dessus]'''
+
+with open('README.md', 'w', encoding='utf-8') as f:
+    f.write(readme_content)
+    
+print("✅ README.md créé")
+
+## 📦 Accès au code source
+
+Le projet est disponible sur GitHub :
+
+🔗 **Lien du dépôt :** [github.com/tvickyanax/fraud-detection-ml](https://github.com/tvickyanax/fraud-detection-ml)
+
+### Cloner le dépôt
+
+```bash
+git clone https://github.com/tvickyanax/fraud-detection-ml.git
+cd fraud-detection-ml
